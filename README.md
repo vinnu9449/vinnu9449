@@ -12,11 +12,11 @@
 
 <!-- Quick Action Badges -->
 <p align="center">
-  <a href="https://vineesha-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/vineesha-dev"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/vinnu_chowdhary/"><img src="https://img.shields.io/badge/LeetCode-Knight_(644%2B)-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://vineesha-portfolio.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-View_PDF-0F8F82?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
-  <a href="mailto:devabhakthunivineesha@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://vineesha-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/vineesha-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/vinnu_chowdhary/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://vineesha-portfolio.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-0F8F82?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+  <a href="mailto:devabhakthunivineesha@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
@@ -154,10 +154,8 @@
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://vineesha-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-vineesha--portfolio.vercel.app-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/vineesha-dev"><img src="https://img.shields.io/badge/LinkedIn-vineesha--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/vinnu_chowdhary/"><img src="https://img.shields.io/badge/LeetCode-vinnu__chowdhary-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="mailto:devabhakthunivineesha@gmail.com"><img src="https://img.shields.io/badge/Email-devabhakthunivineesha%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/vineesha-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:devabhakthunivineesha@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <!-- Footer Wave -->
