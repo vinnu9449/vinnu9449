@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:0F8F82&height=180&section=header&text=Sree%20Sai%20Vineesha%20Devabhakthuni&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Python%20Full%20Stack%20Developer%20%7C%20Data%20Analyst%20%7C%20AI%20%26%20DS%20Graduate&descSize=16&descAlignY=60" width="100%" alt="Sree Sai Vineesha Devabhakthuni Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:0F8F82&height=180&section=header&text=Sree%20Sai%20Vineesha&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Python%20Full%20Stack%20Developer%20%E2%80%A2%20Data%20Analyst&descSize=18&descAlignY=62" width="100%" alt="Sree Sai Vineesha Devabhakthuni Header Banner" />
 </p>
 
 <!-- Animated Subtitle -->
@@ -112,7 +112,7 @@
 
 <p align="center">
   <a href="https://leetcode.com/u/vinnu_chowdhary/">
-    <img src="https://leetcard.jacoblin.cool/vinnu_chowdhary?theme=tokyonight&font=Manrope&ext=heatmap" alt="LeetCode Stats Card for vinnu_chowdhary" />
+    <img src="https://leetcard.jacoblin.cool/vinnu_chowdhary?theme=dark&font=Manrope&ext=heatmap" alt="LeetCode Stats Card for vinnu_chowdhary" />
   </a>
 </p>
 
@@ -121,8 +121,8 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vinnu9449&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinnu9449&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=vinnu9449&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinnu9449&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -135,7 +135,7 @@
 
 | Program | Institution | Timeline | Score |
 | :--- | :--- | :--- | :--- |
-| **Python Fullstack with Gen AI** | NxtWave Intensive, Hyderabad | Ongoing | 6-Month Offline |
+| **Python Full Stack with Gen AI** | NxtWave Intensive, Hyderabad | Ongoing | 6-Month Offline |
 | **B.Tech in AI & Data Science** | Vignan's IIT | Aug 2023 – May 2026 | **CGPA: 8.93** |
 | **Diploma in Civil Engineering** | Sai Ganapati Polytechnic | 2020 – 2023 | **CGPA: 9.02** |
 | **SSC – General Studies** | Sri Chaitanya English Medium School | 2020 | **CGPA: 10** |
